@@ -1,0 +1,4 @@
+interface:
+  display_name: "性能优化"
+  short_description: "对比可重复的测量结果，定位性能瓶颈，提出可验证的优化方案"
+  default_prompt: "$agent-team:team-performance 请调用性能优化智能体完成我指定的任务。"

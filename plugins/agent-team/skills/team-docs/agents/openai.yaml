@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术文档"
+  short_description: "核对代码和实际运行结果，整理接口说明、操作步骤与交接记录"
+  default_prompt: "$agent-team:team-docs 请调用技术文档智能体完成我指定的任务。"

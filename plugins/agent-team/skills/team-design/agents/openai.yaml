@@ -1,0 +1,4 @@
+interface:
+  display_name: "界面设计"
+  short_description: "沿用户流程评估视觉层级、响应式布局与可用性，给出修改建议"
+  default_prompt: "$agent-team:team-design 请调用界面设计智能体完成我指定的任务。"

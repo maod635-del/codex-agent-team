@@ -1,0 +1,32 @@
+{
+  "name": "agent-team",
+  "version": "1.0.0",
+  "description": "智能体工作台。手动选择架构、前端、后端、界面、审查、测试、性能和文档角色，按所选阵容协作。",
+  "skills": "./skills/",
+  "keywords": [
+    "智能体",
+    "多智能体",
+    "工作台",
+    "agent-team",
+    "选人"
+  ],
+  "interface": {
+    "displayName": "智能体工作台",
+    "shortDescription": "从 8 个专业角色中选人，单独派工或自由组队",
+    "longDescription": "选择一个角色直接派工，或输入多个编号组合任务。按你的要求只分析或执行修改。最多同时调度三个子智能体。",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "brandColor": "#4338CA",
+    "composerIcon": "./assets/mark.svg",
+    "logo": "./assets/mark.svg",
+    "defaultPrompt": [
+      "打开选人菜单，我要自己选择智能体。",
+      "只用界面设计和前端开发，先检查当前页面，不修改文件。",
+      "只用代码审查和测试验收，复核当前变更并列出风险。"
+    ]
+  }
+}

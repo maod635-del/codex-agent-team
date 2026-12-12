@@ -1,0 +1,20 @@
+{
+  "name": "local-agent-tools",
+  "interface": {
+    "displayName": "我的开发工具"
+  },
+  "plugins": [
+    {
+      "name": "agent-team",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agent-team"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

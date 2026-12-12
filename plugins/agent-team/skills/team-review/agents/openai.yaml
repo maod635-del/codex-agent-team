@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码审查"
+  short_description: "独立检查代码变更，按影响列出可复现的问题、位置和修复建议"
+  default_prompt: "$agent-team:team-review 请调用代码审查智能体完成我指定的任务。"

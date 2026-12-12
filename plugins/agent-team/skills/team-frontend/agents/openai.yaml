@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端开发"
+  short_description: "按任务实现页面、交互和状态处理，验证关键操作和不同屏幕布局"
+  default_prompt: "$agent-team:team-frontend 请调用前端开发智能体完成我指定的任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "测试验收"
+  short_description: "按验收条件验证正常、失败及回归路径，区分缺陷和环境限制"
+  default_prompt: "$agent-team:team-qa 请调用测试验收智能体完成我指定的任务。"

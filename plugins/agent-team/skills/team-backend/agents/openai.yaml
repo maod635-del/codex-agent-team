@@ -1,0 +1,4 @@
+interface:
+  display_name: "后端开发"
+  short_description: "实现服务接口和数据逻辑，检查权限、并发、兼容性和异常处理"
+  default_prompt: "$agent-team:team-backend 请调用后端开发智能体完成我指定的任务。"

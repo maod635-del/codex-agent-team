@@ -1,0 +1,4 @@
+interface:
+  display_name: "选择智能体"
+  short_description: "按编号或名称自由选择八种专业角色，支持单独执行和组合派工"
+  default_prompt: "$agent-team:team-pick 打开选人菜单，我要自己选择智能体。"

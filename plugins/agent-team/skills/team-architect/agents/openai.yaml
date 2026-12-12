@@ -1,0 +1,4 @@
+interface:
+  display_name: "架构设计"
+  short_description: "梳理跨模块依赖、接口与迁移，给出可执行的设计和回退方案"
+  default_prompt: "$agent-team:team-architect 请调用架构设计智能体完成我指定的任务。"
